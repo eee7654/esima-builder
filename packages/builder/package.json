@@ -1,0 +1,30 @@
+{
+  "name": "@esima/builder",
+  "version": "0.1.0",
+  "description": "A powerful open-source React page builder powered by Puck and Ant Design",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "eslint src/"
+  },
+  "peerDependencies": {
+    "antd": "^6.3.3",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "antd": "^6.3.3",
+    "tsup": "^8.5.1",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@measured/puck": "^0.20.2",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.8.0",
+    "tailwind-merge": "^3.4.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "strict": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "allowJs": true,
+    /* 🔥 تنظیمات حیاتی برای بیلد شدن فایل‌های نوع (Types) */
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    
+    /* 🔥 تنظیمات مسیرها (Alias) که ارور پیدا نکردن ماژول را حل می‌کند */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": ["node_modules", "dist"]
+}

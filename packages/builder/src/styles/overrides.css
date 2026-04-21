@@ -1,0 +1,58 @@
+
+:root {
+  --puck-font-family: inherit !important;
+}
+
+.Puck *{
+  font-family: inherit !important;
+}
+
+.is-rtl .puck-panel {
+  direction: rtl;
+}
+
+/* اصلاح آیکون‌ها و فاصله‌های سایدبار در حالت RTL */
+.is-rtl .puck-sidebar [data-puck-icon] {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+/* اصلاح تب‌های Ant Design که داخل Puck کمی فشرده شدن */
+.is-rtl .ant-tabs-nav-list {
+  min-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.is-ltr .ant-tabs-nav-list {
+  min-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.is-rtl .lucide-chevron-right {
+  rotate: 180deg;
+}
+
+.is-rtl .ant-tabs-tab {
+  margin-left: 16px !important;
+}
+
+.is-ltr .ant-tabs-tab {
+  margin-right: 16px !important;
+  margin-left: 0 !important;
+}
+
+.text-aligner label{
+  width: 33% !important;
+  text-align: center;
+}
+
+.gridDir .ant-radio-button-wrapper {
+  display: grid;
+  place-items: center;
+}
+
+.gridColWidth label {
+  min-width: 63px !important;
+}
